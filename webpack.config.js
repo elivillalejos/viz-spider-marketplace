@@ -48,7 +48,7 @@ var webpackConfig = {
   },
   devServer: {
     static: {
-      directory: path.join(__dirname, "dist"),
+      directory: path.resolve(__dirname, "dist"),
     },
     server: "https",
     port: 8080,
@@ -63,7 +63,7 @@ var webpackConfig = {
   output: {
     hashFunction: "sha256",
     filename: "bundle.js",
-    path: path.join(path.resolve(__dirname), "/dist"),
+    path: path.resolve(__dirname, "dist"),
     library: "[name]",
     libraryTarget: "umd",
   },
